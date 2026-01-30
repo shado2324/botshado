@@ -1,0 +1,9 @@
+
+{
+  "name": "TeleCasino Pro",
+  "description": "A high-end Telegram-style casino web application with solo games like Crash and Dice, and PvP games like Blackjack and Russian Roulette.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
